@@ -10,14 +10,6 @@ payload:
   - DOMAIN,codeload.github.com
   - DOMAIN,gist.github.com
 
-  # Google
-  - DOMAIN,google.com
-  - DOMAIN,www.google.com
-  - DOMAIN-SUFFIX,google.ru
-  - DOMAIN,www.gstatic.com
-  - DOMAIN,fonts.gstatic.com
-  - DOMAIN,fonts.googleapis.com
-
   # Microsoft Store
   - PROCESS-NAME-REGEX,(?i)WinStore.App
   - PROCESS-NAME-REGEX,(?i)Microsoft.WindowsStore

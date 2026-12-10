@@ -42,6 +42,7 @@ payload:
   - DOMAIN-SUFFIX,steamcommunity.com
   - PROCESS-NAME-REGEX,(?i).*SpiritCrossing.*
   - PROCESS-NAME-REGEX,(?i:purple)
+  - PROCESS-NAME,com.riichicity.happywoods
 
    # Nikki
   - DOMAIN-SUFFIX,nikke-kr.com

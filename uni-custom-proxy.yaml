@@ -1,6 +1,8 @@
 payload:
 
     # Other
+  - DOMAIN-SUFFIX,uptodown.com
+  - PROCESS-NAME,com.uptodown
   - DOMAIN-SUFFIX,cloud.unity3d.com
   - DOMAIN-SUFFIX,mxcontent.com
   - DOMAIN-SUFFIX,uqload.vc

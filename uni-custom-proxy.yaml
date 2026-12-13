@@ -41,9 +41,9 @@ payload:
 
     # Games
   - DOMAIN-SUFFIX,usercentrics.eu
-  - DOMAIN-SUFFIX,steamcommunity.com
   - PROCESS-NAME-REGEX,(?i).*SpiritCrossing.*
   - PROCESS-NAME-REGEX,(?i:purple)
+  - PROCESS-NAME,Mahjong-JP.exe
   - PROCESS-NAME,com.riichicity.happywoods
 
    # Nikki

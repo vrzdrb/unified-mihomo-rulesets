@@ -216,16 +216,13 @@ payload:
   - PROCESS-NAME,com.microsoft.copilot
   - PROCESS-NAME,deezer.android.app
   - PROCESS-NAME,org.fdroid.fdroid
-  - PROCESS-NAME,com.google.android.googlequicksearchbox
   - PROCESS-NAME,com.instagram.android
   - PROCESS-NAME,com.soundcloud.android
   - PROCESS-NAME,de.danoeh.antennapod
-  - PROCESS-NAME,com.google.android.youtube
   - PROCESS-NAME,com.zhiliaoapp.musically
   - PROCESS-NAME,com.ss.android.tt.creator
   - PROCESS-NAME,com.spotify.music
   - PROCESS-NAME,deezer.android.app
-  - PROCESS-NAME,com.google.android.apps.youtube.music
 
    # Keyword
   - DOMAIN-KEYWORD,naked

@@ -178,7 +178,6 @@ payload:
   - DOMAIN-KEYWORD,cinema
   - DOMAIN-KEYWORD,deaf
   - DOMAIN-KEYWORD,player
-  - DOMAIN-REGEX,kinogo
   - DOMAIN-SUFFIX,euphoria-hdrezka.org
 
     # REGEX

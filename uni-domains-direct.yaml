@@ -98,6 +98,7 @@ payload:
  - '+.amap.com'
  - '+.amc.yandex.ru'
  - '+.amp-api-edge.apps.apple.com'
+ - '+.amp-api-edge.media.apple.com'
  - '+.amp-api-search-edge.apps.apple.com'
  - '+.amp-api-updates.apps.apple.com'
  - '+.amp-api.apps.apple.com'
